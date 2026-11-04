@@ -1,0 +1,25 @@
+{
+  "type": "tfmg:vat",
+  "heat_level": 2,
+  "ingredients": [
+    {
+      "tag": "c:dusts/coal"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:carbon_dioxide"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "chemica:ash"
+    },
+    {
+      "amount": 250,
+      "id": "chemica:carbon_monoxide"
+    }
+  ]
+}

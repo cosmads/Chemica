@@ -1,0 +1,33 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "chemica:catalysts/platinum"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:ammonia"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:oxygen"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "chemica:platinum_catalyst"
+    },
+    {
+      "amount": 500,
+      "id": "chemica:nitrous_oxide"
+    },
+    {
+      "amount": 200,
+      "id": "minecraft:water"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "chemica:catalysts/nickel"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:benzene"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:hydrogen"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "id": "chemica:nickel_catalyst"
+    },
+    {
+      "amount": 1000,
+      "id": "chemica:cyclohexane"
+    }
+  ]
+}

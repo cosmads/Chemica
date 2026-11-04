@@ -6,6 +6,7 @@ import com.cosmads.chemica.data.tags.ChemicaTags;
 import com.cosmads.chemica.registry.ChemicaFluids;
 import com.cosmads.chemica.registry.ChemicaItems;
 import com.cosmads.chemica.registry.ChemicaVatOperations;
+import com.drmangotea.tfmg.content.machinery.oil_processing.pumpjack.base.PumpjackBaseBlockEntity;
 import com.drmangotea.tfmg.datagen.recipes.builder.VatRecipeGen;
 import com.drmangotea.tfmg.recipes.VatMachineRecipe;
 import com.drmangotea.tfmg.registry.TFMGFluids;
@@ -15,6 +16,7 @@ import com.drmangotea.tfmg.registry.TFMGVatTypes;
 import com.simibubi.create.AllTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.material.Fluids;
 import net.neoforged.neoforge.common.Tags;
 
@@ -117,7 +119,7 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
     //Mixing
     GeneratedRecipe
     MIX_ACRYLONITRILE = mixing("acrylonitrile", b -> b
-            .require(TFMGFluids.ETHYLENE.get(), 1000)
+            .require(TFMGTags.Fluids.ETHYLENE.tag, 1000)
             .require(ChemicaTags.Fluids.AMMONIA.tag, 500)
             .require(ChemMaterial.VANADIUM.catalysts)
             .duration(200)
@@ -152,7 +154,7 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
 
     MIX_CHROMIC_ACID = mixing("chromic_acid", b -> b
             .require(ChemicaTags.Fluids.NITRIC_ACID.tag, 500)
-            .require(TFMGFluids.SULFURIC_ACID.getSource(), 500)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 500)
             .require(ChemMaterial.CHROMIUM.dusts)
             .duration(300)
             .output(ChemicaFluids.CHROMIC_ACID.get().getSource(), 1000)),
@@ -186,8 +188,8 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
             .output(ChemicaFluids.GASOLINE_ADDITIVE_MIX.get().getSource(), 500)),
 
     MIX_HMD_SOLUTION = mixing("hexamethylenediamine_solution", b -> b
-            .require(TFMGFluids.HYDROGEN.getSource(), 1000)
-            .require(TFMGFluids.ETHYLENE.getSource(), 1000)
+            .require(TFMGTags.Fluids.HYDROGEN.tag, 1000)
+            .require(TFMGTags.Fluids.ETHYLENE.tag, 1000)
             .require(ChemicaTags.Fluids.AMMONIA.tag, 500)
             .require(ChemMaterial.NICKEL.catalysts)
             .heatLevel(2)
@@ -226,7 +228,7 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
             .output(ChemicaFluids.HIGH_OCTANE_GASOLINE.get().getSource(), 2500)),
 
     MIX_HYDROCHLORIC_ACID = mixing("hydrochloric_acid", b -> b
-            .require(TFMGFluids.HYDROGEN.getSource(), 500)
+            .require(TFMGTags.Fluids.HYDROGEN.tag, 500)
             .require(ChemicaTags.Fluids.CHLORINE.tag, 500)
             .heatLevel(2)
             .output(ChemicaFluids.HYDROCHLORIC_ACID.get().getSource(), 1000)),
@@ -245,7 +247,7 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
     MIX_NITROGLYCERIN = mixing("nitroglycerin", b -> b
             .require(ChemicaTags.Fluids.NITRIC_ACID.tag, 500)
             .require(ChemicaTags.Fluids.GLYCERIN.tag, 250)
-            .require(TFMGFluids.SULFURIC_ACID.getSource(), 250)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 250)
             .duration(300)
             .output(ChemicaFluids.NITROGLYCERIN.get().getSource(), 900)
             .output(TFMGFluids.SULFURIC_ACID.get().getSource(), 100)),
@@ -281,10 +283,143 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
             .output(TFMGFluids.HOT_AIR.get(), 250)),
 
     MIX_VINYL_CHLORIDE_MONOMER = mixing("vinyl_chloride_monomer", b -> b
-            .require(TFMGFluids.ETHYLENE.get(), 500)
+            .require(TFMGTags.Fluids.ETHYLENE.tag, 500)
             .require(ChemicaTags.Fluids.CHLORINE.tag, 750)
             .duration(300)
             .output(ChemicaFluids.VINYL_CHLORIDE_MONOMER.get().getSource(), 1000))
+
+            ;
+
+    //Reaction
+    GeneratedRecipe
+
+    RACT_ACETONE = create("reaction/acetone", b -> b
+            .allowTypes(List.of(TFMGVatTypes.FIREPROOF.get(), TFMGVatTypes.STEEL.get()))
+            .require(ChemicaTags.Fluids.BENZENE.tag, 250)
+            .require(TFMGTags.Fluids.PROPYLENE.tag, 250)
+            .require(TFMGTags.Fluids.AIR.tag, 250)
+            .require(TFMGFluids.SULFURIC_ACID.getSource(), 50)
+            .duration(300)
+            .output(ChemicaFluids.ACETONE.get().getSource(), 250)
+            .output(ChemicaFluids.PHENOL.get().getSource(), 250)),
+
+    RACT_AMMONIUM_PERSULFATE = reaction("ammonium_persulfate", b -> b
+            .require(ChemicaTags.Fluids.AMMONIA.tag, 500)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 500)
+            .require(ChemicaTags.Fluids.OXYGEN.tag, 1000)
+            .duration(300)
+            .output(ChemicaItems.AMMONIUM_PERSULFATE)),
+
+    RACT_BENZENE = create("reaction/benzene", b -> b
+            .allowTypes(List.of(TFMGVatTypes.CAST_IRON.get(), TFMGVatTypes.STEEL.get()))
+            .require(ChemicaTags.Fluids.PHENOL.tag, 1000)
+            .require(ChemMaterial.ZINC.ingots)
+            .duration(200)
+            .output(ChemicaFluids.BENZENE.get().getSource(), 1000)
+            .output(ChemicaItems.ZINC_DUST)),
+
+    RACT_CARBON_MONOXIDE = reaction("carbon_monoxide", b -> b
+            .require(TFMGTags.Fluids.CARBON_DIOXIDE.tag, 250)
+            .require(ChemMaterial.COAL.dusts)
+            .heatLevel(2)
+            .duration(400)
+            .output(ChemicaFluids.CARBON_MONOXIDE.get().getSource(), 250)
+            .output(ChemicaItems.ASH)),
+
+    RACT_CUMENE = create("reaction/cumene", b -> b
+            .allowTypes(List.of(TFMGVatTypes.CAST_IRON.get(), TFMGVatTypes.STEEL.get()))
+            .require(ChemicaTags.Fluids.BENZENE.tag, 500)
+            .require(TFMGTags.Fluids.PROPYLENE.tag, 500)
+            .duration(300)
+            .output(ChemicaFluids.CUMENE.get().getSource(), 1000)),
+
+    RACT_CYCLOHEXANE = reaction("cyclohexane", b -> b
+            .require(ChemicaTags.Fluids.BENZENE.tag, 250)
+            .require(TFMGTags.Fluids.HYDROGEN.tag, 1000)
+            .require(ChemMaterial.NICKEL.catalysts)
+            .duration(300)
+            .output(ChemicaFluids.CYCLOHEXANE.get().getSource(), 1000)
+            .output(ChemicaItems.NICKEL_CATALYST)),
+
+    RACT_CYCLOHEXANOL = reaction("cyclohexanol", b -> b
+            .require(ChemicaTags.Fluids.CYCLOHEXANE.tag, 1000)
+            .require(ChemicaTags.Fluids.OXYGEN.tag, 1000)
+            .require(ChemMaterial.COBALT.catalysts)
+            .duration(350)
+            .output(ChemicaFluids.CYCLOHEXANOL.get().getSource(), 1000)
+            .output(ChemicaItems.COBALT_CATALYST)),
+
+    RACT_EPICHLOROHYDRIN = create("reaction/epichlorohydrin", b -> b
+            .allowTypes(List.of(TFMGVatTypes.FIREPROOF.get(), TFMGVatTypes.STEEL.get()))
+            .require(ChemMaterial.CAUSTIC_SODA.dusts)
+            .require(ChemicaTags.Fluids.CHLORINE.tag, 1000)
+            .require(Tags.Fluids.WATER, 250)
+            .require(TFMGTags.Fluids.PROPYLENE.tag, 250)
+            .duration(350)
+            .output(ChemicaFluids.EPICHLOROHYDRIN.get(), 1000)
+            .output(ChemicaFluids.HYDROCHLORIC_ACID.get().getSource(), 500)
+            .output(ChemicaFluids.BRINE.get().getSource(), 250)),
+
+    RACT_EPOXY_CIRCUIT = reaction("etched_epoxy_circuit_board", b -> b
+            .require(ChemicaItems.COATED_EPOXY_CIRCUIT_BOARD)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 250)
+            .duration(100)
+            .output(ChemicaItems.ETCHED_EPOXY_CIRCUIT_BOARD)),
+
+    RACT_PVC_CIRCUIT = reaction("etched_pvc_circuit_board", b -> b
+            .require(ChemicaItems.COATED_PVC_CIRCUIT_BOARD)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 250)
+            .duration(100)
+            .output(ChemicaItems.ETCHED_PVC_CIRCUIT_BOARD)),
+
+    RACT_ETHANOL = reaction("ethanol", b -> b
+            .require(Items.SUGAR)
+            .require(Items.SUGAR)
+            .require(Items.SUGAR)
+            .require(ChemicaItems.YEAST)
+            .duration(800)
+            .output(ChemicaFluids.ETHANOL.get().getSource(), 1000)),
+
+    RACT_ETBE = reaction("ethyl_tert_butyl_ether", b -> b
+            .require(ChemicaTags.Fluids.ETHANOL.tag, 500)
+            .require(ChemicaTags.Fluids.BUTENE.tag, 500)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 100)
+            .duration(600)
+            .output(ChemicaFluids.ETHYL_TERT_BUTYL_ETHER.get().getSource(), 500)
+            .output(Fluids.WATER, 250)),
+
+    RACT_HYDROFLUORIC_ACID = reaction("hydrofluoric_acid", b -> b
+            .require(ChemMaterial.FLUORITE.dusts)
+            .require(ChemMaterial.FLUORITE.dusts)
+            .require(TFMGTags.Fluids.SULFURIC_ACID.tag, 1000)
+            .duration(200)
+            .output(ChemicaFluids.HYDROFLUORIC_ACID.get().getSource(), 1000)),
+
+    RACT_NITROUS_OXIDE = reaction("nitrous_oxide", b -> b
+            .require(ChemicaTags.Fluids.AMMONIA.tag, 500)
+            .require(ChemicaTags.Fluids.OXYGEN.tag, 500)
+            .require(ChemMaterial.PLATINUM.catalysts)
+            .duration(200)
+            .output(ChemicaFluids.NITROUS_OXIDE.get().getSource(), 500)
+            .output(Fluids.WATER, 200)
+            .output(ChemicaItems.PLATINUM_CATALYST)),
+
+    RACT_NITROUS_OXIDE_ALT = reaction("nitrous_oxide_alt", b -> b
+            .require(ChemMaterial.COAL.dusts)
+            .require(ChemMaterial.FLUORITE.dusts)
+            .require(ChemicaTags.Fluids.NITRIC_ACID.tag, 500)
+            .duration(200)
+            .output(ChemicaFluids.NITROUS_OXIDE.get().getSource(), 250)
+            .output(Fluids.WATER, 250)),
+
+    RACT_PETHY_AIR = create("reaction/polyethylene_air", b -> b
+            .allowTypes(List.of(TFMGVatTypes.FIREPROOF.get(), TFMGVatTypes.STEEL.get()))
+            .require(ChemicaTags.Fluids.TITANIUM_TETRACHLORIDE.tag, 250)
+            .require(TFMGTags.Fluids.ETHYLENE.tag, 250)
+            .require(TFMGTags.Fluids.AIR.tag, 1000)
+            .duration(400)
+            .output(ChemicaFluids.POLYETHYLENE.get().getSource(), 1000)
+            .output(ChemicaFluids.WASTE_SLURRY.get().getSource(), 100))
 
             ;
 
@@ -314,6 +449,10 @@ public class ChemicaVatRecipeGen extends VatRecipeGen {
 
     public GeneratedRecipe mixing(String name, UnaryOperator<VatMachineRecipe.Builder<VatMachineRecipe>> builder) {
         return create("mixing/" + name, b -> builder.apply(b).allowAllVatTypes().mixing());
+    }
+
+    public GeneratedRecipe reaction(String name, UnaryOperator<VatMachineRecipe.Builder<VatMachineRecipe>> builder) {
+        return create("reaction/" + name, b -> builder.apply(b).allowAllVatTypes());
     }
 
     public ChemicaVatRecipeGen(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {

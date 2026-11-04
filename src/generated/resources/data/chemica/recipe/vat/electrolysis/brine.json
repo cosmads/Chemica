@@ -1,0 +1,35 @@
+{
+  "type": "tfmg:vat",
+  "heat_level": 2,
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:brine"
+    }
+  ],
+  "machines": [
+    "tfmg:electrode",
+    "tfmg:electrode"
+  ],
+  "min_size": 1,
+  "processing_time": 100,
+  "results": [
+    {
+      "amount": 180,
+      "id": "tfmg:hydrogen"
+    },
+    {
+      "amount": 100,
+      "id": "chemica:brine"
+    },
+    {
+      "amount": 360,
+      "id": "chemica:chlorine"
+    },
+    {
+      "amount": 360,
+      "id": "chemica:caustic_soda"
+    }
+  ]
+}

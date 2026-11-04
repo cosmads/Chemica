@@ -1,0 +1,24 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "c:dusts/coal"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:ammonia"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 350,
+  "results": [
+    {
+      "amount": 250,
+      "id": "chemica:amine_catalyst"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "efficiency": 0.9,
+  "exhaust": "tfmg:carbon_dioxide",
   "fluids": "#c:biodiesel",
   "torque": 0.8
 }

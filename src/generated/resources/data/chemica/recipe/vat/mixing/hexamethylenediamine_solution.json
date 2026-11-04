@@ -1,0 +1,38 @@
+{
+  "type": "tfmg:vat",
+  "heat_level": 2,
+  "ingredients": [
+    {
+      "tag": "chemica:catalysts/nickel"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:hydrogen"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:ethylene"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:ammonia"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 600,
+  "results": [
+    {
+      "id": "chemica:nickel_catalyst"
+    },
+    {
+      "amount": 1000,
+      "id": "chemica:hexamethylenediamine_solution"
+    }
+  ]
+}

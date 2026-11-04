@@ -1,0 +1,23 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "item": "chemica:carbon_fiber_strands"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:epoxy_resin"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "id": "chemica:carbon_fiber_composite_sheet"
+    }
+  ]
+}

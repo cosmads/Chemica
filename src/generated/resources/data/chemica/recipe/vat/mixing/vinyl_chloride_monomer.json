@@ -1,0 +1,26 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:ethylene"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 750,
+      "tag": "c:chlorine"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "amount": 1000,
+      "id": "chemica:vinyl_chloride_monomer"
+    }
+  ]
+}

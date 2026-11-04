@@ -1,0 +1,18 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "c:dusts/ash"
+    }
+  ],
+  "machines": [
+    "tfmg:centrifuge"
+  ],
+  "min_size": 1,
+  "results": [
+    {
+      "chance": 0.2,
+      "id": "chemica:soda_ash"
+    }
+  ]
+}

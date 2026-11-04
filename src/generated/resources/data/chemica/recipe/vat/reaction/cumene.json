@@ -1,0 +1,27 @@
+{
+  "type": "tfmg:vat",
+  "allowed_vat_types": [
+    "tfmg:cast_iron",
+    "tfmg:steel"
+  ],
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:benzene"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:propylene"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "amount": 1000,
+      "id": "chemica:cumene"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "type": "tfmg:vat",
+  "allowed_vat_types": [
+    "tfmg:fireproof",
+    "tfmg:steel"
+  ],
+  "ingredients": [
+    {
+      "tag": "c:dusts/caustic_soda"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:chlorine"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:water"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:propylene"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 350,
+  "results": [
+    {
+      "amount": 1000,
+      "id": "chemica:epichlorohydrin"
+    },
+    {
+      "amount": 500,
+      "id": "chemica:hydrochloric_acid"
+    },
+    {
+      "amount": 250,
+      "id": "chemica:brine"
+    }
+  ]
+}

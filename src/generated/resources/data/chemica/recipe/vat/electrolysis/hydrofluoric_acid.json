@@ -1,0 +1,27 @@
+{
+  "type": "tfmg:vat",
+  "heat_level": 2,
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:hydrofluoric_acid"
+    }
+  ],
+  "machines": [
+    "tfmg:electrode",
+    "tfmg:electrode"
+  ],
+  "min_size": 1,
+  "processing_time": 100,
+  "results": [
+    {
+      "amount": 500,
+      "id": "tfmg:hydrogen"
+    },
+    {
+      "amount": 500,
+      "id": "chemica:fluorine"
+    }
+  ]
+}

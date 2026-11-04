@@ -1,0 +1,34 @@
+{
+  "type": "tfmg:vat",
+  "allowed_vat_types": [
+    "tfmg:fireproof",
+    "tfmg:steel"
+  ],
+  "heat_level": 4,
+  "ingredients": [
+    {
+      "item": "chemica:purified_graphite_flakes"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:water"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "c:oxygen"
+    }
+  ],
+  "machines": [
+    "chemica:platinum_electrode",
+    "chemica:platinum_electrode"
+  ],
+  "min_size": 3,
+  "processing_time": 300,
+  "results": [
+    {
+      "id": "chemica:electrochemically_exfoliated_graphene"
+    }
+  ]
+}

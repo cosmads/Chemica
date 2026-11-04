@@ -1,5 +1,6 @@
 {
   "efficiency": 1.2,
+  "exhaust": "tfmg:carbon_dioxide",
   "fluids": "#c:high_octane_gasoline",
   "speed": 1.6,
   "torque": 2.3

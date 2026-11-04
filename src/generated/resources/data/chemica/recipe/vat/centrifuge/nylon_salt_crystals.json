@@ -1,0 +1,22 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "chemica:crystals/nylon_salt"
+    }
+  ],
+  "machines": [
+    "tfmg:centrifuge"
+  ],
+  "min_size": 1,
+  "results": [
+    {
+      "count": 2,
+      "id": "chemica:nylon_salt"
+    },
+    {
+      "chance": 0.35,
+      "id": "chemica:nylon_salt"
+    }
+  ]
+}

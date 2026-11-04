@@ -1,0 +1,28 @@
+{
+  "type": "tfmg:vat",
+  "allowed_vat_types": [
+    "tfmg:cast_iron",
+    "tfmg:steel"
+  ],
+  "ingredients": [
+    {
+      "tag": "c:ingots/zinc"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:phenol"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "chemica:zinc_dust"
+    },
+    {
+      "amount": 1000,
+      "id": "chemica:benzene"
+    }
+  ]
+}

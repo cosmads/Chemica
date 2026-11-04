@@ -1,0 +1,29 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "c:dusts/chromium"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:nitric_acid"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:sulfuric_acid"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "amount": 1000,
+      "id": "chemica:chromic_acid"
+    }
+  ]
+}

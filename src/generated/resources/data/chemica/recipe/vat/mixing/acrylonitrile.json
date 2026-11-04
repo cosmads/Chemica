@@ -1,0 +1,32 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "chemica:catalysts/vanadium"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:ethylene"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:ammonia"
+    }
+  ],
+  "machines": [
+    "tfmg:mixer"
+  ],
+  "min_size": 1,
+  "processing_time": 200,
+  "results": [
+    {
+      "id": "chemica:vanadium_catalyst"
+    },
+    {
+      "amount": 500,
+      "id": "chemica:acrylonitrile"
+    }
+  ]
+}

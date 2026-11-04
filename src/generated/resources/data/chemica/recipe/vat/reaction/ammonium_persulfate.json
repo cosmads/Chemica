@@ -1,0 +1,27 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:ammonia"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "c:sulfuric_acid"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:oxygen"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 300,
+  "results": [
+    {
+      "id": "chemica:ammonium_persulfate"
+    }
+  ]
+}

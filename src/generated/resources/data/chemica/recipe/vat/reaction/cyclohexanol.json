@@ -1,0 +1,29 @@
+{
+  "type": "tfmg:vat",
+  "ingredients": [
+    {
+      "tag": "chemica:catalysts/cobalt"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:cyclohexane"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 1000,
+      "tag": "c:oxygen"
+    }
+  ],
+  "min_size": 1,
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "chemica:cobalt_catalyst"
+    },
+    {
+      "amount": 1000,
+      "id": "chemica:cyclohexanol"
+    }
+  ]
+}
