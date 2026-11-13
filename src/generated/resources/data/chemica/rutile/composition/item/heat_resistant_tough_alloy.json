@@ -3,15 +3,12 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:null"
         },
         {
-          "amount": 1,
           "id": "rutile:tungsten"
         },
         {
-          "amount": 1,
           "id": "rutile:iridium"
         }
       ]

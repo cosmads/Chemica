@@ -3,15 +3,12 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:sodium"
         },
         {
-          "amount": 1,
           "id": "rutile:hydrogen"
         },
         {
-          "amount": 1,
           "id": "rutile:sulfur"
         },
         {

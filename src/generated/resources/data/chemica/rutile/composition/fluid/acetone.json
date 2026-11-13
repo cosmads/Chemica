@@ -4,7 +4,6 @@
       "amount": 2,
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:carbon"
         },
         {
@@ -16,11 +15,9 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:carbon"
         },
         {
-          "amount": 1,
           "id": "rutile:oxygen"
         }
       ]

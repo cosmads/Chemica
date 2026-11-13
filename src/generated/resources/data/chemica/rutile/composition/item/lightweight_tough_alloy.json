@@ -3,15 +3,12 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:aluminum"
         },
         {
-          "amount": 1,
           "id": "rutile:titanium"
         },
         {
-          "amount": 1,
           "id": "rutile:magnesium"
         }
       ]

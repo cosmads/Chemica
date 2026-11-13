@@ -51,13 +51,11 @@ public class ChemicaRutileProvider {
             addData("iridium", List.of(IRIDIUM_DUST.asItem(), IRIDIUM_INGOT.asItem(), IRIDIUM_NUGGET.asItem(), IRIDIUM_SHEET.asItem(), UNFINISHED_REINFORCED_IRIDIUM_PLATE.asItem(), REINFORCED_IRIDIUM_PLATE.asItem()), c -> c.element(RutileElements.Ir));
             addData("magnesium", List.of(MAGNESIUM_DUST.asItem(), MAGNESIUM_INGOT.asItem(), MAGNESIUM_NUGGET.asItem(), MAGNESIUM_SHEET.asItem()), c -> c.element(RutileElements.Mg));
             addData("molybdenum", List.of(MOLYBDENUM_INGOT.asItem(), MOLYBDENUM_NUGGET.asItem()), c -> c.element(RutileElements.Mo));
-            addData("platinum", List.of(PLATINUM_DUST.asItem(), AllItems.CRUSHED_PLATINUM.asItem(), PLATINUM_INGOT.asItem(), PLATINUM_NUGGET.asItem(), PLATINUM_ELECTRODE.asItem(), PLATINUM_BLOCK.asItem(), RAW_PLATINUM_BLOCK.asItem()), c -> c.element(RutileElements.Pt));
+            addData("platinum", List.of(AllItems.CRUSHED_PLATINUM.asItem(), PLATINUM_ELECTRODE.asItem()), c -> c.element(RutileElements.Pt));
             addData("silver", List.of(SILVER_DUST.asItem(), AllItems.CRUSHED_SILVER.asItem(), SILVER_INGOT.asItem(), SILVER_NUGGET.asItem(), SILVER_SHEET.asItem(), RAW_SILVER.asItem(), DEEPSLATE_SILVER_ORE.asItem()), c -> c.element(RutileElements.Ag));
             addData("sodium", List.of(SODIUM_DUST.asItem(), SODIUM_INGOT.asItem()), c -> c.element(RutileElements.Na));
             addData("tantalum", List.of(TANTALUM_DUST.asItem(), TANTALUM_INGOT.asItem(), TANTALUM_NUGGET.asItem(), TANTALUM_SHEET.asItem()), c -> c.element(RutileElements.Ta));
-            addData("tin", List.of(TIN_DUST.asItem(), AllItems.CRUSHED_TIN.asItem(), TIN_INGOT.asItem(), TIN_NUGGET.asItem(), TIN_SHEET.asItem(), RAW_TIN.asItem(), TIN_ORE.asItem(), DEEPSLATE_TIN_ORE.asItem()), c -> c.element(RutileElements.Sn));
-            addData("titanium", List.of(TITANIUM_DUST.asItem(), TITANIUM_INGOT.asItem(), TITANIUM_NUGGET.asItem(), TITANIUM_SHEET.asItem()), c -> c.element(RutileElements.Ti));
-            addData("tungsten", List.of(TUNGSTEN_DUST.asItem(), TUNGSTEN_INGOT.asItem(), TUNGSTEN_NUGGET.asItem(), RAW_TUNGSTEN.asItem(), DEEPSLATE_WOLFRAMITE_ORE.asItem()), c -> c.element(RutileElements.W));
+            addData("tin", List.of(AllItems.CRUSHED_TIN.asItem()), c -> c.element(RutileElements.Sn));
             addData("tungsten_carbide", List.of(TUNGSTEN_CARBIDE_DUST.asItem(), TUNGSTEN_CARBIDE_INGOT.asItem()), c -> c.element(RutileElements.W).element(RutileElements.C));
             addData("vanadium", List.of(VANADIUM_DUST.asItem(), CRUSHED_RAW_VANADIUM.asItem(), VANADIUM_INGOT.asItem(), VANADIUM_NUGGET.asItem()), c -> c.element(RutileElements.V));
 

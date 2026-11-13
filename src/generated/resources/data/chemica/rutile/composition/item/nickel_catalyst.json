@@ -3,23 +3,18 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:nickel"
         },
         {
-          "amount": 1,
           "id": "rutile:aluminum"
         },
         {
-          "amount": 1,
           "id": "rutile:sodium"
         },
         {
-          "amount": 1,
           "id": "rutile:oxygen"
         },
         {
-          "amount": 1,
           "id": "rutile:hydrogen"
         }
       ]

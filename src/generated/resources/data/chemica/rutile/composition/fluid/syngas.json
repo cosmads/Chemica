@@ -7,11 +7,9 @@
           "id": "rutile:hydrogen"
         },
         {
-          "amount": 1,
           "id": "rutile:carbon"
         },
         {
-          "amount": 1,
           "id": "rutile:oxygen"
         }
       ]

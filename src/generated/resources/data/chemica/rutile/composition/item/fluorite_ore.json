@@ -3,7 +3,6 @@
     {
       "elements": [
         {
-          "amount": 1,
           "id": "rutile:calcium"
         },
         {
@@ -11,7 +10,6 @@
           "id": "rutile:fluorine"
         },
         {
-          "amount": 1,
           "id": "rutile:lead"
         }
       ]
