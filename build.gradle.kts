@@ -105,12 +105,12 @@ repositories {
     maven("https://dl.cloudsmith.io/public/wolfieboy09/liquid-fuel-reburned/maven/")
 
     maven {
-        name = "Krystals Snapshots Maven"
-        url = uri("https://krystalsmaven.oreostack.uk/snapshots") // TFMG
+        name = "Metallurgists Snapshots Maven"
+        url = uri("https://maven.metallurgists.dev/snapshots") // TFMG
     }
     maven {
-        name = "Krystals Releases Maven"
-        url = uri("https://krystalsmaven.oreostack.uk/releases") // Rutile
+        name = "Metallurgists Releases Maven"
+        url = uri("https://maven.metallurgists.dev/releases") // Rutile
     }
     maven("https://maven.ryanhcode.dev/releases") // Sable Companion
 
